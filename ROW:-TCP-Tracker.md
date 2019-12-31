@@ -25,6 +25,6 @@ Fields:
 * `STATUS REJECTED`- w/ conditional rules 
   * (SUBMISSION STATUS is `REJECTED`, custom value = 1; 
   * SUBMISSION STATUS is not `REJECTED`, custom value = 0)
-* STATUS NO REVIEW REQUIRED - w/ conditional rules 
+* `STATUS NO REVIEW REQUIRED` - w/ conditional rules 
   * (SUBMISSION STATUS is `NO REVIEW REQUIRED`, custom value = 1; 
   * SUBMISSION STATUS is not `NO REVIEW REQUIRED`, custom value = 0)
