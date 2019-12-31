@@ -12,13 +12,19 @@ Fields:
 
 * `STATUS APPROVED` - w/ conditional rules 
   * (SUBMISSION STATUS is `APPROVED`, custom value = 1; SUBMISSION STATUS is not `APPROVED`, custom value = 0)
-* `STATUS RETURNED`
-  *(SUBMISSION STATUS is `RETURNED`, custom value = 1; SUBMISSION STATUS is not `RETURNED`, custom value = 0)
-* `STATUS REVIEW IN PROGRESS`
-  *(SUBMISSION STATUS is `REVIEW IN PROGRESS`, custom value = 1; SUBMISSION STATUS is not `REVIEW IN PROGRESS`, custom value = 0)
-* `STATUS PENDING`
-  *(SUBMISSION STATUS is `PENDING`, custom value = 1; SUBMISSION STATUS is not `PENDING`, custom value = 0)
-* `STATUS REJECTED`
-  *(SUBMISSION STATUS is `REJECTED`, custom value = 1; SUBMISSION STATUS is not `REJECTED`, custom value = 0)
-* STATUS NO REVIEW REQUIRED
-   *(SUBMISSION STATUS is `NO REVIEW REQUIRED`, custom value = 1; SUBMISSION STATUS is not `NO REVIEW REQUIRED`, custom value = 0)
+
+* `STATUS RETURNED`- w/ conditional rules 
+  * (SUBMISSION STATUS is `RETURNED`, custom value = 1; 
+  * SUBMISSION STATUS is not `RETURNED`, custom value = 0)
+* `STATUS REVIEW IN PROGRESS`- w/ conditional rules 
+  * (SUBMISSION STATUS is `REVIEW IN PROGRESS`, custom value = 1; 
+  * SUBMISSION STATUS is not `REVIEW IN PROGRESS`, custom value = 0)
+* `STATUS PENDING`- w/ conditional rules 
+  * (SUBMISSION STATUS is `PENDING`, custom value = 1; 
+  * SUBMISSION STATUS is not `PENDING`, custom value = 0)
+* `STATUS REJECTED`- w/ conditional rules 
+  * (SUBMISSION STATUS is `REJECTED`, custom value = 1; 
+  * SUBMISSION STATUS is not `REJECTED`, custom value = 0)
+* STATUS NO REVIEW REQUIRED - w/ conditional rules 
+  * (SUBMISSION STATUS is `NO REVIEW REQUIRED`, custom value = 1; 
+  * SUBMISSION STATUS is not `NO REVIEW REQUIRED`, custom value = 0)
