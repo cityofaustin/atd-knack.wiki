@@ -1,6 +1,6 @@
 This module is currently in the [Data Tracker application](https://data.mobility.austin.gov/data-tracker/#), called `Traffic Control Plans`. 
 
-Basic structure: 
+## Basic Structure
 
 * `+ TCP record created (Parent)`- Status reflects what TCP submission status is
   * `TCP submission entry`- Status: `Returned`
@@ -8,7 +8,7 @@ Basic structure:
 
 On `tcp_tracking_submissions` object table
 
-Fields:
+## Fields:
 
 * `STATUS APPROVED` - w/ conditional rules 
   * (SUBMISSION STATUS is `APPROVED`, custom value = 1; SUBMISSION STATUS is not `APPROVED`, custom value = 0)
@@ -28,3 +28,17 @@ Fields:
 * `STATUS NO REVIEW REQUIRED` - w/ conditional rules 
   * (SUBMISSION STATUS is `NO REVIEW REQUIRED`, custom value = 1; 
   * SUBMISSION STATUS is not `NO REVIEW REQUIRED`, custom value = 0)
+
+### Status roll-up
+When a TCP submission is added to a TCP record, the parent TCP record status should reflect the last TCP submission
+
+IN PROGRESS: Dev team will help code an small enhancement where when the submission line's status is updated, it will update the parent record. 
+
+### Reporting
+10 day business day due date
+Table: `tcp_tracking_submission`
+Field: 
+* `DAYS_ELAPSED` - populated by script (see Data Publication log: `tcp_business_days`
+* `ELAPSED LESS THAN 10` - conditional rules set. _Used for reporting table_
+* `ELAPSED 10 TO 15` - conditional rules set. _Used for reporting table_
+* `ELAPSED 15 PLUS` - conditional rules set. _Used for reporting table_
