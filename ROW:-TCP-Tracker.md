@@ -43,4 +43,4 @@ Field:
 * `ELAPSED 10 TO 15` - conditional rules set. _Used for reporting table_
 * `ELAPSED 15 PLUS` - conditional rules set. _Used for reporting table_
 
-Report: Average Review Time (Business Days) & Average Review Time by Month (Business Days)
+Reports: **Average Review Time (Business Days)** & **Average Review Time by Month (Business Days)**
