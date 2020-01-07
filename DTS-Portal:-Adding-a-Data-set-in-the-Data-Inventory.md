@@ -73,4 +73,6 @@ Click the **Submit** Button.
 * **Feature Class Name** - The authoritative feature class name
 * **Dataset URL** - link to the dataset (ex. REST, Socrata URL)
 
+Click the "Add New Instance" button to finish.
+
 Adding subsequent data set instances help identify the workflow of how the data set gets published and which environment the data set is edited primarily on.
